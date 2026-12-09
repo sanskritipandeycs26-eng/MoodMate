@@ -1,0 +1,6 @@
+{
+  "name": "MoodMate – Mood and Wellness Journal",
+  "description": "A private daily journaling and mood-tracking platform for students and working adults to record feelings, organise thoughts, and understand weekly mood patterns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
